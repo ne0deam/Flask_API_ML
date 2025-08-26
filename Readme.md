@@ -36,8 +36,8 @@
 ## Развертывание системы
 
 ```
-git clone https://github.com/ne0deam/Flask_API_ML_classify.git
-cd Flask_API_ML_classify
+git clone https://github.com/ne0deam/Flask_API_ML.git
+cd Flask_API_ML
 docker-compose up -d
 ```
 Посмотрим логи на генераторе запросов
